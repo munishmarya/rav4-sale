@@ -9,7 +9,7 @@
     { src: 'photos/07-odometer.jpg',    cap: 'Odometer — 77,872 km' }
   ];
 
-  var PUBLIC_URL = 'https://munishmarya.github.io/rav4-sale/';
+  var PUBLIC_URL = 'https://ledgermmarya.duckdns.org/concept-rav4/';
   var galleryUrl = (location.protocol === 'file:') ? PUBLIC_URL : (location.origin + location.pathname);
 
   var WA_NUMBER = '971508832046';
